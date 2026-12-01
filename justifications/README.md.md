@@ -29,9 +29,9 @@ Origins: CLD-1.8, CLD-1.10, CLD-1.19, OG-5 · Intention i-7558d17b · 2026-11-21
 
 ## Arbol Claude Driver > Subscription lifetime and explicit maintenance
 
-Reason: Document native Claude Code sign-in, local attachment and the qualification handover.
+Reason: Qualification wording names process-termination recovery instead of a boot transition
 
-Origins: CLD-1.8, CLD-1.10, CLD-1.19, OG-5 · Intention i-7558d17b · 2026-11-21
+Origins: DRV-6.26 · Intention i-122ea057 · 2026-12-01
 
 ## Arbol Claude Driver > Sylvan Stack 2
 
