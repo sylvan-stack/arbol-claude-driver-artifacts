@@ -5,9 +5,9 @@ role: authored
 
 ## <before SpanFailure>
 
-Reason: Bind Claude case-owned public calls to original provider custody
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-6.21 · Intention i-9ef03ea3 · 2026-11-23
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## Directory
 
@@ -137,9 +137,9 @@ Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-e18349a3 · 2026-
 
 ## H1Child._verify_helper
 
-Reason: Author Claude full-inventory local/report and actual independent H1 lifetime support under accepted4da, source-only without gate wiring.
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-e18349a3 · 2026-11-15
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## H1Child.abort
 
@@ -263,9 +263,9 @@ Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-e18349a3 · 2026-
 
 ## _expected_writer
 
-Reason: Author Claude full-inventory local/report and actual independent H1 lifetime support under accepted4da, source-only without gate wiring.
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-e18349a3 · 2026-11-15
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## _ids
 
@@ -299,9 +299,9 @@ Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-e18349a3 · 2026-
 
 ## _suite_current
 
-Reason: Author Claude full-inventory local/report and actual independent H1 lifetime support under accepted4da, source-only without gate wiring.
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-e18349a3 · 2026-11-15
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## _writer
 
@@ -359,9 +359,9 @@ Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-82f40957 · 2026-
 
 ## TerminalCloseScope._graph
 
-Reason: Publish reviewed actual Claude broker close and whole-unit witness
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-6.21 · Intention i-3a79dcd7 · 2026-11-23
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## TerminalCloseScope._original_lease
 
@@ -395,9 +395,9 @@ Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-82f40957 · 2026-
 
 ## TerminalHelperWitness.verify
 
-Reason: Author fixed terminal-close evidence and one-use original admission descriptor interception around the sole genuine runner finish, source-only without gate wiring.
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-5.11, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-82f40957 · 2026-11-15
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## TerminalCloseScope.<before TerminalCloseScope.__exit__>
 
@@ -671,9 +671,9 @@ Origins: DRV-6.21 · Intention i-a3f0dc3d · 2026-11-23
 
 ## BrokerRegistrationCapture._profile
 
-Reason: Capture actual source-bound broker registration without changing production
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-6.21 · Intention i-a3f0dc3d · 2026-11-23
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
 ## BrokerTerminalWitness
 
@@ -731,7 +731,7 @@ Origins: DRV-6.21 · Intention i-9ef03ea3 · 2026-11-23
 
 ## _public_graph
 
-Reason: Bind Claude case-owned public calls to original provider custody
+Reason: Test helper builds the shared registry records in their new shape without a machine-session field
 
-Origins: DRV-6.21 · Intention i-9ef03ea3 · 2026-11-23
+Origins: DRV-6.26 · Intention i-72b4272f · 2026-12-01
 
