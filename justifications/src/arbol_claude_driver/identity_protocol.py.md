@@ -347,15 +347,15 @@ Origins: DRV-0.17, DRV-6.18, DRV-6.21, CLD-1.22 · Intention i-047dae3d · 2026-
 
 ## installed_registry
 
-Reason: Resolve the exact committed Claude and arbol CLI packages in their installed locations
+Reason: Find the installed registry and stable Builds in ~/.arbol/builds
 
-Origins: DRV-6.22 · Intention i-0a85232a · 2026-11-23
+Origins: OG-14 · Intention i-cf60a681 · 2026-12-01
 
 ## registered_payload_root
 
-Reason: Resolve the exact committed Claude and arbol CLI packages in their installed locations
+Reason: Find the installed registry and stable Builds in ~/.arbol/builds
 
-Origins: DRV-6.22 · Intention i-0a85232a · 2026-11-23
+Origins: OG-14 · Intention i-cf60a681 · 2026-12-01
 
 ## verify_installed_registration
 
