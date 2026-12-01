@@ -17,9 +17,9 @@ Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-bcb062a5 · 2026-
 
 ## Admission._check
 
-Reason: Reject boolean frame versions and replaced writer leases during final custody settlement
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-be5d6d0a · 2026-11-14
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## Admission.finish
 
@@ -29,15 +29,15 @@ Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-be5d6d0a · 2026-
 
 ## Admission.prepare_helper
 
-Reason: Reject boolean frame versions and replaced writer leases during final custody settlement
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-be5d6d0a · 2026-11-14
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## Admission.receive
 
-Reason: Resolve the exact committed Claude and arbol CLI packages in their installed locations
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.22 · Intention i-0a85232a · 2026-11-23
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## Frames
 
@@ -95,9 +95,9 @@ Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-bcb062a5 · 2026-
 
 ## HelperHandoff.acknowledge
 
-Reason: Compose existing Claude helper ticket with joined async child and acknowledgement
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.18, DRV-6.21, CLD-1.22 · Intention i-116b0ba6 · 2026-11-15
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## HelperHandoff.context_path
 
@@ -155,9 +155,9 @@ Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-bcb062a5 · 2026-
 
 ## boot_uuid
 
-Reason: Register independently leased normal metadata writers through exact acknowledged handoff before state access
+Removed: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-bcb062a5 · 2026-11-14
+Removed by Intention i-d3ca7e38 · 2026-12-01
 
 ## descriptor_number
 
@@ -167,9 +167,9 @@ Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-bcb062a5 · 2026-
 
 ## normal_context
 
-Reason: Register independently leased normal metadata writers through exact acknowledged handoff before state access
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-bcb062a5 · 2026-11-14
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## process_identity
 
@@ -197,9 +197,9 @@ Origins: DRV-6.18, DRV-6.20, DRV-6.21, CLD-1.22 · Intention i-be5d6d0a · 2026-
 
 ## <before current_admission>
 
-Reason: Resolve the exact committed Claude and arbol CLI packages in their installed locations
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-6.22 · Intention i-0a85232a · 2026-11-23
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## current_admission
 

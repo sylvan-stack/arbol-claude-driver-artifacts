@@ -287,9 +287,9 @@ Origins: DRV-0.17, DRV-6.18, DRV-6.21, CLD-1.22 · Intention i-d8c8a92b · 2026-
 
 ## validate
 
-Reason: Complete isolated normal bootstrap with the accepted exact Darwin kernel process-start representation and reserved administrative refusal
+Reason: Shared registry records identify processes by PID and kernel start time only; the machine-session field and lookup are retired
 
-Origins: DRV-0.17, DRV-6.18, DRV-6.21, CLD-1.22 · Intention i-047dae3d · 2026-11-14
+Origins: DRV-6.26 · Intention i-d3ca7e38 · 2026-12-01
 
 ## <before BsdInfo>
 
