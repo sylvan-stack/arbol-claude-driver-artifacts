@@ -5,9 +5,9 @@ role: authored
 
 ## <before Refusal>
 
-Reason: Resolve the exact committed Claude and arbol CLI packages in their installed locations
+Reason: The Claude Driver must compare its gate and registration group with a list of three, or its new Build refuses the cohort the retirement installs.
 
-Origins: DRV-6.22 · Intention i-0a85232a · 2026-11-23
+Origins: DRV-7.1 · Intention i-a8a61613 · 2026-12-03
 
 ## <before relative>
 
